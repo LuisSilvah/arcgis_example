@@ -1,0 +1,25 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-54.5712585332704, -24.426587951113]
+      },
+      "properties": {
+        "CODIGO": "01"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-54.5712585332704, -24.426587951113]
+      },
+      "properties": {
+        "CODIGO": "02"
+      }
+    }
+  ]
+}
